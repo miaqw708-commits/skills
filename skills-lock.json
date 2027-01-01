@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "roblox-datastores": {
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
+      "computedHash": "95e2f88c89d3e8f1cfe1e9eb76d13ef0b256333703a64f72a20389fa307a7ab0",
+      "skillPath": "skills/other-engines/roblox-datastores/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-luau": {
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
+      "computedHash": "eefceb8e01889889b46d2bcbb8bedf69abcde8e46a2e2e726b0f79579452d057",
+      "skillPath": "skills/other-engines/roblox-luau/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-studio-workflow": {
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
+      "computedHash": "af92052f849d1e95acbe25a67a84e0f56c176f8501730a57acc7d8867836bb1e",
+      "skillPath": "skills/other-engines/roblox-studio-workflow/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roblox-ui": {
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
+      "computedHash": "338359488025e1dbb6f01fe77cc5dc37b86f687173f88372267a19d44a1f577f",
+      "skillPath": "skills/other-engines/roblox-ui/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
